@@ -30,6 +30,8 @@
 
 <img width="1242" height="992" alt="image" src="https://github.com/user-attachments/assets/28b59e84-bbf3-49b2-b087-5b550ba62c58" />
 
+#  6.Display employees whose job_id is 'MAN'.
+
 
 
 
