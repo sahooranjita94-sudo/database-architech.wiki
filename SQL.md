@@ -1,19 +1,19 @@
-1. Select all columns from the EMPLOYEES table.
+#  1. Select all columns from the EMPLOYEES table.
    ##  Structure-Desc employees;
 <img width="1397" height="563" alt="image" src="https://github.com/user-attachments/assets/024d4212-486c-4c7c-adab-d736ce21215a" />
-2.  Retrieve the first and last names of all employees.
+#  2.  Retrieve the first and last names of all employees.
 
 
         Structure - select <field name>,<field name> from <table name>;
 <img width="1407" height="975" alt="image" src="https://github.com/user-attachments/assets/63b37a7d-9bef-46ae-8017-6c59154fd6e0" />
-3.  Show all employees whose salary greater then 4000 or less then 14000.
+#  3.  Show all employees whose salary greater then 4000 or less then 14000.
 
 
        select employee_id,first_name,salary from employees where salary < 4000 and salary > 14000;
  
 <img width="1361" height="942" alt="image" src="https://github.com/user-attachments/assets/bba59bde-38da-4a39-a9d8-3f79bcdbe196" />
 
-4. List employees whose salary is greater than 5000.
+#  4. List employees whose salary is greater than 5000.
 
 # 5.  Find employees who work in department 90.
 
