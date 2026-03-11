@@ -52,6 +52,12 @@
 
 # 9.Get employees without a manager.
 
+<img width="1798" height="952" alt="image" src="https://github.com/user-attachments/assets/05205523-61f5-41f9-b89d-d20ba95c8007" />
+
+# 10.Retrieve employee names and salaries, PF 10% of salary, HRA 12% of Salary and Total
+Salary = Salary +HRA-PF.
+
+
 
 
 
