@@ -43,6 +43,9 @@
 
 <img width="1682" height="970" alt="image" src="https://github.com/user-attachments/assets/f5604e0d-4cb9-4cc5-a9c1-62ec13d159db" />
 
+# 8.Show employees with a commission percentage.
+
+<img width="1392" height="932" alt="image" src="https://github.com/user-attachments/assets/21bfa5fa-23ec-4965-8933-212be1e2ce30" />
 
 
 
