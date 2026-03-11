@@ -47,6 +47,11 @@
 
 <img width="1392" height="932" alt="image" src="https://github.com/user-attachments/assets/21bfa5fa-23ec-4965-8933-212be1e2ce30" />
 
+<img width="990" height="500" alt="image" src="https://github.com/user-attachments/assets/8296a621-68ec-4783-be71-14e816e99c93" />
+
+
+# 9.Get employees without a manager.
+
 
 
 
