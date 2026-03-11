@@ -39,6 +39,11 @@
 
 <img width="1238" height="1015" alt="image" src="https://github.com/user-attachments/assets/c025639c-68b9-4f97-8713-8f3a7f21b4cf" />
 
+# 7.List employees without department
+
+<img width="1682" height="970" alt="image" src="https://github.com/user-attachments/assets/f5604e0d-4cb9-4cc5-a9c1-62ec13d159db" />
+
+
 
 
 
