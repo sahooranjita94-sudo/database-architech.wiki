@@ -1,7 +1,7 @@
 #  1. Select all columns from the EMPLOYEES table.
    ##  Structure-Desc employees;
 <img width="1397" height="563" alt="image" src="https://github.com/user-attachments/assets/024d4212-486c-4c7c-adab-d736ce21215a" />
-#  2.  Retrieve the first and last names of all employees.
+# 2.  Retrieve the first and last names of all employees.
 
 
         Structure - select <field name>,<field name> from <table name>;
@@ -15,12 +15,14 @@
 
 #  4. List employees whose salary is greater than 5000.
 
-# 5.  Find employees who work in department 90.
+
 
 
         select employee_id,first_name,salary from employees where salary < 5000;
 
 <img width="1303" height="1012" alt="image" src="https://github.com/user-attachments/assets/7ff0ba68-d025-45df-bd60-1651001050cd" />
+
+# 5.  Find employees who work in department 90.
 
 
 
