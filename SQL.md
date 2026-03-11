@@ -59,6 +59,16 @@ Salary = Salary +HRA-PF.
 
 <img width="1358" height="648" alt="image" src="https://github.com/user-attachments/assets/79328d77-fde9-4448-9b45-8e8c5939652d" />
 
+#  11.Retrieve employee names and salaries, PF 10% of salary, HRA 12% of Salary and Total
+Salary = Salary +HRA-PF.
+
+
+    select employee_id,first_name,salary "monthly salary",salary*.10 pf,salary*.12 HRA,salary + (salary*.12)- (salary*.10) as "final salary" from employees;
+
+
+
+<img width="1530" height="967" alt="image" src="https://github.com/user-attachments/assets/76780f9e-b934-4091-8810-bf95a2737eeb" />
+
 
 
 
