@@ -57,6 +57,9 @@
 # 10.Retrieve employee names and salaries, PF 10% of salary, HRA 12% of Salary and Total
 Salary = Salary +HRA-PF.
 
+<img width="1358" height="648" alt="image" src="https://github.com/user-attachments/assets/79328d77-fde9-4448-9b45-8e8c5939652d" />
+
+
 
 
 
