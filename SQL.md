@@ -7,6 +7,7 @@
         Structure - select <field name>,<field name> from <table name>;
 <img width="1407" height="975" alt="image" src="https://github.com/user-attachments/assets/63b37a7d-9bef-46ae-8017-6c59154fd6e0" />
 3.  Show all employees whose salary greater then 4000 or less then 14000.
+    select employee_id,first_name,salary from employees where salary < 4000 and salary > 14000;
  
 <img width="1361" height="942" alt="image" src="https://github.com/user-attachments/assets/bba59bde-38da-4a39-a9d8-3f79bcdbe196" />
 
