@@ -1,4 +1,6 @@
 1. Select all columns from the EMPLOYEES table.
 <img width="1397" height="563" alt="image" src="https://github.com/user-attachments/assets/024d4212-486c-4c7c-adab-d736ce21215a" />
 2.  Retrieve the first and last names of all employees.
+<img width="1407" height="975" alt="image" src="https://github.com/user-attachments/assets/63b37a7d-9bef-46ae-8017-6c59154fd6e0" />
+
 
