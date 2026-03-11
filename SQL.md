@@ -71,6 +71,10 @@ Salary = Salary +HRA-PF.
 
 
 
+# 12. Select the employees whose last name start with ‘L’.
+
+
+
 
 
 
