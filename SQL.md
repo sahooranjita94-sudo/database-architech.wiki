@@ -16,7 +16,7 @@
 4. List employees whose salary is greater than 5000.
 
 
-     select employee_id,first_name,salary from employees where salary < 5000;
+        select employee_id,first_name,salary from employees where salary < 5000;
 
 <img width="1303" height="1012" alt="image" src="https://github.com/user-attachments/assets/7ff0ba68-d025-45df-bd60-1651001050cd" />
 
