@@ -24,5 +24,10 @@
 
 # 5.  Find employees who work in department 90.
 
+   select employee_id,first_name,department_id from employees where department_id=90;
+
+<img width="1242" height="992" alt="image" src="https://github.com/user-attachments/assets/28b59e84-bbf3-49b2-b087-5b550ba62c58" />
+
+
 
 
