@@ -15,6 +15,8 @@
 
 4. List employees whose salary is greater than 5000.
 
+# 5.  Find employees who work in department 90.
+
 
         select employee_id,first_name,salary from employees where salary < 5000;
 
