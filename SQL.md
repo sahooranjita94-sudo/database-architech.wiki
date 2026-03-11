@@ -33,5 +33,11 @@
 #  6.Display employees whose job_id is 'MAN'.
 
 
+   select employee_id,first_name,job_id from employees where job_id like '_%MAN';
+
+<img width="1238" height="1015" alt="image" src="https://github.com/user-attachments/assets/c025639c-68b9-4f97-8713-8f3a7f21b4cf" />
+
+
+
 
 
