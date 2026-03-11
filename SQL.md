@@ -10,4 +10,6 @@
  
 <img width="1361" height="942" alt="image" src="https://github.com/user-attachments/assets/bba59bde-38da-4a39-a9d8-3f79bcdbe196" />
 
+4. List employees whose salary is greater than 5000.
+
 
