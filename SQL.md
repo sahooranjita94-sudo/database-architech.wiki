@@ -118,6 +118,10 @@ select employee_id,first_name,last_name,salary from employees where last_name li
 
 <img width="1143" height="1011" alt="image" src="https://github.com/user-attachments/assets/40dd65a2-8f85-49ba-9993-dcf808880893" />
 
+# 17.Display employees having First Name start with ‘P’ and working in department 80.
+
+
+
 
 
 
