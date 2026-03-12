@@ -91,6 +91,13 @@ select employee_id,first_name,last_name,salary from employees where last_name li
 # 14.Find the employees in department 50.
 
 
+  select employee_id,first_name,department_id from employees where department_id=50;
+
+
+<img width="1377" height="971" alt="image" src="https://github.com/user-attachments/assets/c25bd374-4919-48f2-831c-1f6f242ecf53" />
+
+
+
 
 
 
