@@ -128,6 +128,43 @@ select employee_id,first_name,last_name,salary from employees where last_name li
 
   <img width="1202" height="1008" alt="image" src="https://github.com/user-attachments/assets/df2f46bd-8667-48c0-b323-c9f97e14eb13" />
 
+# 18.  Show the full name (first + last name) of each employee.
+
+
+ select employee_id,first_name|| ' '|| last_name"full name" from employees;
+
+<img width="1555" height="931" alt="image" src="https://github.com/user-attachments/assets/91610826-0725-49c5-9152-a3380a93800d" />
+
+# 19. List employees where the salary is between 3000 and 6000.
+
+
+
+  select employee_id,first_name,salary from employees
+  where salary between 3000 and 6000;
+
+<img width="1122" height="702" alt="image" src="https://github.com/user-attachments/assets/c8dcdf7b-d830-4693-9408-65c310e0a2e1" />
+
+# 20.  Show the employee’s first name who receive a commission.
+
+
+     select employee_id,first_name,commission_pct from employees
+     where commission_pct is not null;
+<img width="1258" height="963" alt="image" src="https://github.com/user-attachments/assets/f2452296-3ca1-4fed-9cbb-362f315fbcfb" />
+
+# 21. List employees who don’t receive a commission.
+
+
+
+
+      select employee_id,first_name,commission_pct from employees
+     where commission_pct is  null;
+
+<img width="1332" height="748" alt="image" src="https://github.com/user-attachments/assets/4ed5e41f-8bb9-4030-8082-7de74ec80463" />
+
+
+
+
+
 
 
 
