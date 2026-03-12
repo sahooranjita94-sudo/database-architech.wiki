@@ -121,6 +121,13 @@ select employee_id,first_name,last_name,salary from employees where last_name li
 # 17.Display employees having First Name start with ‘P’ and working in department 80.
 
 
+   select employee_id,first_name,department_id from employees 
+   where first_name like'P%' and department_id=80;
+
+<img width="1202" height="1008" alt="image" src="https://github.com/user-attachments/assets/df2f46bd-8667-48c0-b323-c9f97e14eb13" />
+
+
+
 
 
 
