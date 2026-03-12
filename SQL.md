@@ -73,6 +73,13 @@ Salary = Salary +HRA-PF.
 
 # 12. Select the employees whose last name start with ‘L’.
 
+     
+
+select employee_id,first_name,last_name,salary from employees where last_name like 'L%';
+
+<img width="1106" height="681" alt="image" src="https://github.com/user-attachments/assets/c095365b-ea01-47ce-8a9d-c4be90411ba0" />
+
+
 
 
 
