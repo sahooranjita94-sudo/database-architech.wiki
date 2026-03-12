@@ -88,6 +88,9 @@ select employee_id,first_name,last_name,salary from employees where last_name li
 
 <img width="855" height="1022" alt="image" src="https://github.com/user-attachments/assets/2a39d491-a11c-49a5-afe0-886f95e1ef3a" />
 
+# 14.Find the employees in department 50.
+
+
 
 
 
