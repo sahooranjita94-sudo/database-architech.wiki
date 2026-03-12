@@ -79,6 +79,16 @@ select employee_id,first_name,last_name,salary from employees where last_name li
 
 <img width="1106" height="681" alt="image" src="https://github.com/user-attachments/assets/c095365b-ea01-47ce-8a9d-c4be90411ba0" />
 
+# 13. Select job IDs from employees table.
+   
+
+
+        select job_id from employees;
+
+
+<img width="855" height="1022" alt="image" src="https://github.com/user-attachments/assets/2a39d491-a11c-49a5-afe0-886f95e1ef3a" />
+
+
 
 
 
