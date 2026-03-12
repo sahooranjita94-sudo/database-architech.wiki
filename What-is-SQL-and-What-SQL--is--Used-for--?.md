@@ -1,3 +1,34 @@
+# SQL stands for Structured Query Language. It is a language used to communicate with databases.SQL is a language used to create, manage, and retrieve data from databases.
+   
+
+  SQL helps you to:
+
+    . Store data in a database
+
+     . Retrieve data from a database
+
+      . Update data in a database
+
+       . Delete data from a database
+
+        . Create and manage tables
+
+  SQL commands are mainly divided into 5 types.
+    
+   1. DDL (Data Definition Language)-Used to create or modify database objects like tables.
+   2. DML (Data Manipulation Language)-Used to add, update, or delete data in a table.
+   3. DQL (Data Query Language)-Used to retrieve data from the database.
+   4. DCL (Data Control Language)-Used to control access or permissions.
+   5. TCL (Transaction Control Language)-Used to manage transactions in the database.
+
+
+
+
+
+
+
+
+
 #  1. Select all columns from the EMPLOYEES table.
    ##  Structure-Desc employees;
 <img width="1397" height="563" alt="image" src="https://github.com/user-attachments/assets/024d4212-486c-4c7c-adab-d736ce21215a" />
