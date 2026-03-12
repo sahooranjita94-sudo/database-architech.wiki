@@ -110,6 +110,15 @@ select employee_id,first_name,last_name,salary from employees where last_name li
 
 <img width="1358" height="976" alt="image" src="https://github.com/user-attachments/assets/c1118a93-892e-412a-a002-9ff8fb507465" />
 
+# 16. Find employees whose names contain the letter 'e'.
+
+
+
+   select employee_id,first_name,last_name from employees where first_name like '%e%' and last_name like '%e%';
+
+<img width="1143" height="1011" alt="image" src="https://github.com/user-attachments/assets/40dd65a2-8f85-49ba-9993-dcf808880893" />
+
+
 
 
 
