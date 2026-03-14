@@ -56,6 +56,25 @@
 <img width="1000" height="678" alt="image" src="https://github.com/user-attachments/assets/6ef9cea5-fb7f-4846-ad0c-f8a091423a4a" />
 
 7. Get average salary per department.
+    
+
+
+     select department_id,avg(salary) from employees group by department_id;
+
+
+<img width="1296" height="677" alt="image" src="https://github.com/user-attachments/assets/aa366f7d-fb4f-4f6e-86bb-9f7cd45407c8" />
+
+  8.Show departments with more than 5 employees.
+
+
+   select department_id,count(*) from employees group by department_id having count(*)>5;
+
+<img width="1222" height="283" alt="image" src="https://github.com/user-attachments/assets/8e9cdc8f-efdd-487f-b651-af39bcabeff8" />
+
+9. Count how many managers exist.
+
+
+
 
 
 
