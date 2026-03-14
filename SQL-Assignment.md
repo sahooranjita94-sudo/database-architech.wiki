@@ -82,6 +82,44 @@
 10. Get average commission percentage (excluding NULLs).
 
 
+    select avg(commission_pct) from employees where commission is not null;
+
+
+<img width="1367" height="351" alt="image" src="https://github.com/user-attachments/assets/2f5fa3a1-5bee-4fd9-9206-e4f458ba81ff" />
+
+
+11. Find job ID with highest average salary.
+
+
+
+      select job_id,avg(salary) from employees group by job_id order by avg(salary) desc;
+
+
+
+<img width="1467" height="827" alt="image" src="https://github.com/user-attachments/assets/f6d4aa9c-419f-4a2f-8ded-181b57ded128" />
+
+12. Show job IDs with more than 3 employees.
+
+
+  select job_id,count(*) from employees group by job_id having count(*) > 3;
+
+<img width="1423" height="420" alt="image" src="https://github.com/user-attachments/assets/c2bdcbfb-7ffd-45cb-bf24-cd15b30ddbe2" />
+
+13. Display department-wise minimum and maximum salaries.
+
+
+  select department_id,max(salary),min(salary) group by department_id;
+
+<img width="1731" height="597" alt="image" src="https://github.com/user-attachments/assets/1bf01fbe-d126-4f90-aa33-cfad0c8e961d" />
+
+14. List the total number of departments.
+
+
+
+
+
+
+
 
 
 
