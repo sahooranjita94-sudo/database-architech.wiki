@@ -74,7 +74,20 @@
 9. Count how many managers exist.
 
 
+       select count(*) manager_id from employees;
 
+<img width="860" height="543" alt="image" src="https://github.com/user-attachments/assets/93698f2c-1657-405f-b653-e3da8686e7d7" />
+
+
+10. Get average commission percentage (excluding NULLs).
+
+
+
+
+
+
+
+ 
 
 
 
