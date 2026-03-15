@@ -131,6 +131,44 @@
 
 16. Get number of employees hired each year.
 
+
+
+    select hire_date,extract( year from hire_date) from employees;
+
+<img width="1197" height="608" alt="image" src="https://github.com/user-attachments/assets/94f522ef-4b82-488e-b83f-0a18032efed5" />
+
+19. Find number of employees hired in each month.
+
+    
+   select _hire_date,extract(month from hire_date) from employees;
+
+<img width="1187" height="612" alt="image" src="https://github.com/user-attachments/assets/6fff9032-622c-4cb1-87fc-80945c126a06" />
+
+17. List departments where average salary > 5000.
+
+
+   select department_id,avg(salary) from employees group by department_id having avg(salary)> 5000;
+
+<img width="1356" height="687" alt="image" src="https://github.com/user-attachments/assets/a3d720de-a76c-47ab-9a08-4604634714e3" />
+
+ 20. Show employee count grouped by first letter of their last name.
+
+     
+
+      select last_name,substr(last_name,1,1) from employees;
+
+
+<img width="1101" height="685" alt="image" src="https://github.com/user-attachments/assets/ab8fa752-269e-42ca-83fc-50e39c763a0f" />
+
+
+
+
+
+
+   
+
+
+
   
 
 
