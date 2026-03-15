@@ -115,6 +115,27 @@
 14. List the total number of departments.
 
 
+  select count(*) department_id from employees;
+
+<img width="910" height="287" alt="image" src="https://github.com/user-attachments/assets/0f0a8dfe-c9b4-4531-a45f-1294a9315911" />
+
+15. Find department with highest total salary paid.
+
+   
+
+    select department_id,sum(salary) from employees group by department_id order by sum(salary) desc;
+
+
+<img width="1381" height="676" alt="image" src="https://github.com/user-attachments/assets/78ba1e9b-6e0a-453a-bfa6-daeff885bc53" />
+<img width="1432" height="628" alt="image" src="https://github.com/user-attachments/assets/51499ffc-7916-4dd7-a45c-c38a6c71fc2a" />
+
+16. Get number of employees hired each year.
+
+  
+
+
+
+
 
 
 
