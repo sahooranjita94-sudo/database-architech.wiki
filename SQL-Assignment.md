@@ -42,10 +42,12 @@
 5. Get total salary paid by each departments.
 
 
-    select department_id,sum(salary) as total_salary from employees
-    group by department_id;
 
-<img width="873" height="643" alt="image" src="https://github.com/user-attachments/assets/2ba72e1e-1fa0-46fa-9fa6-c95f14148916" />
+       select department_id,sum(salary)  from employees
+        group by department_id;
+
+<img width="1376" height="695" alt="image" src="https://github.com/user-attachments/assets/21ac1e9f-5f91-43aa-92cc-01e2e064cec1" />
+
 
 6. Find number of employees per job title.
 
