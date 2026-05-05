@@ -28,18 +28,20 @@ for a server or background process
 # Oracle Database Memory Structures
 The SGA is the memory area that contains data and control information for the instance. There are various types
 
-  :Shared pool: Is a portion of the SGA
+  ## Shared pool: Is a portion of the SGA
 
                 – Library cache
                 — Shared SQL area
                 – Data dictionary cache
                 – Control structures
             Caches various constructs that can be shared among users
-  :Database buffer cache: Is part of the SGA  
+
+  ## Database buffer cache: Is part of the SGA  
                         Holds copies of data blocks that are read from data files 
                      Is shared by all concurrent users 
                      Caches blocks of data retrieved from the database
-  :Redo log buffer: Holds information about changes made to the database 
+
+  ## Redo log buffer: Holds information about changes made to the database 
                     Contains redo entries that have the information to redo changes made by operations such as DML and DDL
 
                     Caches redo information (used for instance recovery) until it can be written to the physical redo log files stored on the disk
