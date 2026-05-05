@@ -1,0 +1,19 @@
+# VIRTUAL BOX: https://www.virtualbox.org/wiki/Downloads
+
+     Open the link given above  
+   Choose ‘Windows hosts’ option and download the virtual box. 
+    Install the downloaded software into your system. 
+    To create a VM (Virtual Machine) 
+• Click on the ‘New’ icon present at the top of the virtual
+
+<img width="649" height="560" alt="image" src="https://github.com/user-attachments/assets/62f9dea3-7548-4b67-8fd6-efeef49102cc" /
+ 
+To create a VM
+
+ 
+• Click on the ‘New’ icon present at the top of the virtual 
+box interface.  
+• Give a name of the machine 
+• Select Type as: Linux  
+• Select version as: - ORACLE 64 bit
+
