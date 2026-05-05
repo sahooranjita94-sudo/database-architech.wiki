@@ -10,3 +10,8 @@
 # Instance: Database Configurations
 
 The instance consists of memory structures and background processes associated with thatinstance. Every time an instance is started, a shared memory area called the System Global Area (SGA).
+# Connecting to the Database Instance
+• Connection: Communication between a user process and
+an instance
+• Session: Specific connection of a user to an instance
+through a user process
