@@ -8,7 +8,7 @@
 
 
 
-     <img width="625" height="567" alt="image" src="https://github.com/user-attachments/assets/5a03a8f4-4ae0-4317-bcec-4eb46c550310" />
+  <img width="625" height="567" alt="image" src="https://github.com/user-attachments/assets/5a03a8f4-4ae0-4317-bcec-4eb46c550310" />
 
  
     ## 1.To create VM(virtual machine)
@@ -38,10 +38,13 @@ box interface.
 ## 5.Again select the default option 
 
 <img width="582" height="452" alt="image" src="https://github.com/user-attachments/assets/a3bd430b-d2fb-4db8-93a1-4ff9b111fc0d" />
-## 6.Now set the Hard Disk size to 40 GB  
+
+ ## 6.Now set the Hard Disk size to 40 GB  
 
 <img width="482" height="417" alt="image" src="https://github.com/user-attachments/assets/651f6256-0085-4cbd-a0f2-4d9817c6bac0" />
-## 7.Now by Clicking on ‘Create’, VM will be  created.
+
+ ## 7.Now by Clicking on ‘Create’, VM will be  created.
+
 <img width="1061" height="366" alt="image" src="https://github.com/user-attachments/assets/70ba8aed-8512-4202-b416-16f0ba884359" />
 
 
