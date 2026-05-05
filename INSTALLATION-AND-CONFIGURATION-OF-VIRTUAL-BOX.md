@@ -11,7 +11,7 @@
   <img width="625" height="567" alt="image" src="https://github.com/user-attachments/assets/5a03a8f4-4ae0-4317-bcec-4eb46c550310" />
 
  
-    ## 1.To create VM(virtual machine)
+ ## 1. To create VM(virtual machine)
 
  
 • Click on the ‘New’ icon present at the top of the virtual 
