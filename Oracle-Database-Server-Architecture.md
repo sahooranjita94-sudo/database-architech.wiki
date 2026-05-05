@@ -51,7 +51,7 @@ The SGA is the memory area that contains data and control information for the in
 ## Background Processes
  ### Database writer process (DBWn)-Writes modified (dirty) buffers in the database buffer cache to disk, To advance the checkpoint .
 ### Log writer process (LGWR)-Writes the redo log buffer to a redo log file on disk
-    When a user process commits a transaction
+ -When a user process commits a transaction
 – When the redo log buffer is one-third full
 – Before a DBWn process writes modified buffers to disk
 – Every 3 seconds
@@ -70,6 +70,9 @@ The SGA is the memory area that contains data and control information for the in
 log switch has occurred
 • Can collect transaction redo data and transmit that data to
 standby destinations
+
+<img width="1023" height="668" alt="image" src="https://github.com/user-attachments/assets/0814571a-d86f-42f0-aab6-047b9bfb086a" />
+
 
 
 
