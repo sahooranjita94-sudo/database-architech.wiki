@@ -48,6 +48,29 @@ The SGA is the memory area that contains data and control information for the in
 
 <img width="687" height="553" alt="image" src="https://github.com/user-attachments/assets/2f559137-667e-4b6f-8db0-d73f87ebc31a" />
 
+## Background Processes
+ ### Database writer process (DBWn)-Writes modified (dirty) buffers in the database buffer cache to disk, To advance the checkpoint .
+### Log writer process (LGWR)-Writes the redo log buffer to a redo log file on disk
+    When a user process commits a transaction
+– When the redo log buffer is one-third full
+– Before a DBWn process writes modified buffers to disk
+– Every 3 seconds
+###  Checkpoint process (CKPT)-Control file
+– Each data file header
+• System monitor process (SMON)-Performs recovery at instance startup
+• Cleans up unused temporary segments
+
+
+### Process monitor process (PMON)-Performs process recovery when a user process fails
+– Cleans up the database buffer cache
+– Frees resources that are used by the user process
+• Monitors sessions for idle session timeout
+• Dynamically registers database services with listeners
+###  Archiver processes (ARCn)-Copy redo log files to a designated storage device after a
+log switch has occurred
+• Can collect transaction redo data and transmit that data to
+standby destinations
+
 
 
 
