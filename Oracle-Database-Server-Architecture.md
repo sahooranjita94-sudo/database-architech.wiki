@@ -127,7 +127,7 @@ An Oracle Database is a collection of physical files that store actual data and 
 
 7.LGWR writes redo to Redo Log Files
 
-8.DBWR writes data back to Da
+8.DBWR writes data back to Data files
 
 
 
