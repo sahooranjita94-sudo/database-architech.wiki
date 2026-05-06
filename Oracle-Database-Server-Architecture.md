@@ -113,21 +113,21 @@ An Oracle Database is a collection of physical files that store actual data and 
 ###  How Database Works (Step-by-Step)
 
 
-1.User sends SQL query
+1.User sends SQL query(server process)
 
-2.Query goes to Instance (SGA)
+2.Query goes to Instance (SGA)(Library Cache-syntax check)
 
-3.Oracle checks Shared Pool (SQL already exists or not)
+3.Oracle checks Shared Pool (SQL already exists or not)(Data Dictionary-semetic check)
 
-4.Data searched in Buffer Cache
+4.Data searched in data Buffer Cache
 
-5.If not found → read from Data Files
+5.If not found → read from Data Files(Hard Parse)
 
-6.Any change → stored in Redo Log Buffer
+6.Any change → stored in Redo Log Buffer(after commite to add SCN(system change number)
 
-7.LGWR writes redo to Redo Log Files
+7.LGWR writes redo to Redo Log Files(write every 3 sec)
 
-8.DBWR writes data back to Data files
+8.DBWR writes data back to Data files(dirty buffers)(after checkpoint issue)
 
 
 
