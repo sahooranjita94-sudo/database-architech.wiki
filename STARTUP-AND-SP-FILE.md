@@ -79,12 +79,19 @@ Security-More secure
 ## Parameter
 
 db_name=prod
+
 sga_size=
+
 pga_size=
+
 controlfile location
+
 adum file location
+
 FRA(fast recovery area)
+
 db_block_size=
+
 undo_tablespace=undotbs1
 
 
