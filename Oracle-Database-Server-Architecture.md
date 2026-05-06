@@ -78,9 +78,9 @@ standby destinations
 An Oracle Database is a collection of physical files that store actual data and metadata on disk
 
 <img width="511" height="395" alt="image" src="https://github.com/user-attachments/assets/91696eb7-585a-4993-ab7c-cf7ee12c192a" />
-  ### Data Files
-
-      Store actual data:
+  
+### Data Files
+   Store actual data:
       Tables
       Indexes
       Organized into tablespaces
