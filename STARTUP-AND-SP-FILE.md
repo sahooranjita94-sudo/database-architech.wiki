@@ -55,13 +55,22 @@ Database files NOT opened
 
 ## Difference Between SPFILE and PFILE in Oracle Database
 
-Feature              SPFILE (Server Parameter File)                    PFILE (Parameter File)
+Feature                SPFILE (Server Parameter File)                                  PFILE (Parameter File)                
 ***
-Filetype
-Editable
+                    
+
+Filetype                 Binary(Dynamic)file                              text(static)file
+
+
+Editable                    cannot edit manually                            edit manually
+
 Managed By
+
 Changes
+
 Default Usage
+
 Location
+
 Security
 
