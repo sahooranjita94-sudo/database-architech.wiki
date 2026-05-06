@@ -40,3 +40,22 @@ Database files NOT opened
  Users can access database
 
  Normal working stage
+
+## SPFILE in Oracle Database
+
+  SPFILE is a binary file that stores database initialization parameters used during startup.
+
+ SPFILE (Server Parameter File) is a binary file AND Dynamic file that stores Oracle database initialization parameters.
+
+ It is used when the database starts (STARTUP).
+
+ .Memory size (SGA, PGA)
+  .Database name
+  .Control file locations
+
+## Difference Between SPFILE and PFILE in Oracle Database
+
+Feature           SPFILE (Server Parameter File)               PFILE (Parameter File)
+***
+
+
