@@ -111,9 +111,18 @@ undo_tablespace=undotbs1
 
   Less secure than SPFILE
 
+ Default name: init.ora
+
   >initprod.ora
 
 sql>show parameter spfile(when value is null)
+
+ Text file (human readable)
+
+ Changes do not apply immediately
+
+  Must restart database
+PFILE is a manually editable text file (init.ora) that stores Oracle initialization parameters and is used during database startup
 
 
 
