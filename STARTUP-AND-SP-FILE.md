@@ -49,28 +49,43 @@ Database files NOT opened
 
  It is used when the database starts (STARTUP).
 
+  sql>show parameter spfile
+
+  spfileprod.ora
+
  .Memory size (SGA, PGA)
   .Database name
   .Control file locations
 
-## Difference Between SPFILE and PFILE in Oracle Database
 
-Feature                   SPFILE (Server Parameter File)                                     PFILE (Parameter File)                
+
+## Feature   sPFILE (server Parameter File)                                                                
 
                     
 
-Filetype                        Binary(Dynamic)file                              text(static)file
+Filetype   -Binary(Dynamic)file                              
 
 
-Editable                          cannot edit manually                            edit manually
+Editable    -cannot edit manually                            
 
-Managed By
+Managed By-Oracle Server
 
-Changes
+Changes-Dynamic (no restart sometimes)
 
-Default Usage
 
-Location
+Location-Server-side
 
-Security
+Security-More secure
+## Parameter
+
+db_name=prod
+sga_size=
+pga_size=
+controlfile location
+adum file location
+FRA(fast recovery area)
+db_block_size=
+undo_tablespace=undotbs1
+
+
 
