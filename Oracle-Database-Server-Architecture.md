@@ -5,7 +5,8 @@
 
 
    
-<img width="672" height="543" alt="image" src="https://github.com/user-attachments/assets/e828ae5d-39aa-488f-af26-ca8ffc5055a1" />
+<img width="1050" height="802" alt="image" src="https://github.com/user-attachments/assets/bb66ef51-46f3-4c20-bba6-b58515d27c62" />
+
 
 # Instance: Database Configurations
 
