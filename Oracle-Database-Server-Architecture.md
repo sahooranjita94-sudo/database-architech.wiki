@@ -79,22 +79,23 @@ An Oracle Database is a collection of physical files that store actual data and 
 
 <img width="511" height="395" alt="image" src="https://github.com/user-attachments/assets/91696eb7-585a-4993-ab7c-cf7ee12c192a" />
   
-### Data Files
-   Store actual data:
-      Tables
-      Indexes
-      Organized into tablespaces
 
-  ### Control Files
-     Store metadata:
-     Database name
-     Data file locations
-     Checkpoint info
-     Very important for database startup
-
-  ### Redo Log Files
-     Store all changes made to data
-      Used for recovery if crash happens
+###    1. Data Files (.dbf)
+Store actual data
+Tables
+Indexes
+Organized into tablespaces
+Example: users01.dbf
+### 2. Control Files
+Store database metadata
+Database name
+File locations
+Checkpoint info
+Required to start the database
+### 3. Redo Log files
+ Store all changes
+Used for crash recovery
+Organized in log groups
 
 
 
