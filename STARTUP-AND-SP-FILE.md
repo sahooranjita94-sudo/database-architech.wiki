@@ -95,4 +95,26 @@ db_block_size=
 undo_tablespace=undotbs1
 
 
+## PFILE (parameter file)
+
+ pfile(Parameter File) is a text file(static),also called init.ora file that stores initialization parameters used when the database starts
+
+ PFILE is a text-based initialization file that stores database parameters and is manually edited.
+
+ Text file (readable)
+
+ Manual editing possible
+
+ Used during database startup
+
+  Requires restart after changes
+
+  Less secure than SPFILE
+
+  >initprod.ora
+
+sql>show parameter spfile(when value is null)
+
+
+
 
