@@ -10,8 +10,12 @@
                   ↓
                  DISK
  It stores:
- . tables
- . indexes
+  . tables
+
+  . indexes
+## view
+
+  dba_tablespaces
 ## common use
   SYSTEM – core database metadata
 
@@ -25,5 +29,9 @@
 
 # datafile
  A datafile is a physical file stored on the operating system disk. It actually contains the real database data
+
+## view
+ 
+ dba_data_files;
 
  :users01.dbf
