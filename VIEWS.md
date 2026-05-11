@@ -64,6 +64,7 @@ show parameter control_files;
 <img width="1902" height="712" alt="image" src="https://github.com/user-attachments/assets/b333c807-c16c-4d73-ba22-78e216b50b2d" />
 
 <img width="700" height="517" alt="image" src="https://github.com/user-attachments/assets/ffaff741-3792-4e7d-b833-bae5124961b6" />
+## Archivelog
 
 <img width="1917" height="377" alt="image" src="https://github.com/user-attachments/assets/04a88ca1-944a-4cc7-b540-beb2ee493829" />
 
