@@ -55,6 +55,26 @@ show parameter control_files;
 
 <img width="1142" height="441" alt="image" src="https://github.com/user-attachments/assets/01252ce3-eebd-4e3e-8c25-b2ce09a20722" />
 
+## log file
+
+ select * from v$logfile;
+
+  select * from v$log;
+
+<img width="1902" height="712" alt="image" src="https://github.com/user-attachments/assets/b333c807-c16c-4d73-ba22-78e216b50b2d" />
+
+<img width="700" height="517" alt="image" src="https://github.com/user-attachments/assets/ffaff741-3792-4e7d-b833-bae5124961b6" />
+
+<img width="1917" height="377" alt="image" src="https://github.com/user-attachments/assets/04a88ca1-944a-4cc7-b540-beb2ee493829" />
+
+<img width="787" height="691" alt="image" src="https://github.com/user-attachments/assets/aa47ca07-5175-48f2-90d8-2ccce0f75fff" />
+
+
+
+
+
+
+
 
 
 
