@@ -16,6 +16,10 @@
 ## view
 
   dba_tablespaces
+
+<img width="957" height="797" alt="image" src="https://github.com/user-attachments/assets/e65ccbb2-6dec-4992-aa52-6875ef46f1ce" />
+
+
 ## common use
   SYSTEM – core database metadata
 
@@ -26,6 +30,12 @@
   TEMP – temporary operations (sorting, joins)
 
   UNDO – rollback/transaction data
+<img width="1272" height="576" alt="image" src="https://github.com/user-attachments/assets/741e01ec-3dc9-48a8-af9c-bffd366c0ced" />
+
+<img width="797" height="406" alt="image" src="https://github.com/user-attachments/assets/a8112ce7-34ee-41c1-b154-c497e4bd30a8" />
+
+       
+
 
 # datafile
  A datafile is a physical file stored on the operating system disk. It actually contains the real database data
@@ -34,4 +44,11 @@
  
  dba_data_files;
 
- :users01.dbf
+ users01.dbf
+
+<img width="950" height="480" alt="image" src="https://github.com/user-attachments/assets/68416970-f5d4-42f0-8c4b-8e82bb122041" />
+<img width="887" height="561" alt="image" src="https://github.com/user-attachments/assets/c102214d-b5e2-4f88-bbd3-563b2f81015a" />
+
+
+
+ 
