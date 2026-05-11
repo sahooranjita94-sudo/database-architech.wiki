@@ -66,6 +66,10 @@ show parameter control_files;
 <img width="700" height="517" alt="image" src="https://github.com/user-attachments/assets/ffaff741-3792-4e7d-b833-bae5124961b6" />
 ## Archivelog
 
+ alter system switch logfile;
+select * from v$log;
+
+
 <img width="1917" height="377" alt="image" src="https://github.com/user-attachments/assets/04a88ca1-944a-4cc7-b540-beb2ee493829" />
 
 <img width="787" height="691" alt="image" src="https://github.com/user-attachments/assets/aa47ca07-5175-48f2-90d8-2ccce0f75fff" />
