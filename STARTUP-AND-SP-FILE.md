@@ -124,6 +124,9 @@ sql>show parameter spfile(when value is null)
   Must restart database
 PFILE is a manually editable text file (init.ora) that stores Oracle initialization parameters and is used during database startup
 
+<img width="1067" height="887" alt="image" src="https://github.com/user-attachments/assets/a21a91d5-7772-4511-85bb-f1851c685ce4" />
+
+
 
 
 
