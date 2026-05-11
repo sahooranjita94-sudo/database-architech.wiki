@@ -9,6 +9,12 @@
          DATAFILE (Physical)
                   ↓
                  DISK
+
+
+      
+<img width="652" height="327" alt="image" src="https://github.com/user-attachments/assets/7d61a20e-0af4-4092-bb3c-a1612f68ecd0" />
+
+
  It stores:
   . tables
 
@@ -30,6 +36,26 @@
   TEMP – temporary operations (sorting, joins)
 
   UNDO – rollback/transaction data
+
+
+   ## use of 
+
+   Create tablespace
+
+   Drop tablepaces
+
+   tablespace offline
+
+   tablespace onine
+
+   tablespace backup
+
+   tablespace restore
+
+   tablespace resize
+
+
+
 <img width="1272" height="576" alt="image" src="https://github.com/user-attachments/assets/741e01ec-3dc9-48a8-af9c-bffd366c0ced" />
 
 <img width="797" height="406" alt="image" src="https://github.com/user-attachments/assets/a8112ce7-34ee-41c1-b154-c497e4bd30a8" />
@@ -39,6 +65,21 @@
 
 # datafile
  A datafile is a physical file stored on the operating system disk. It actually contains the real database data
+
+## Use of
+  Add datafile
+
+  Datafile offline
+
+  Datafile online
+
+  datafile resize
+
+  Drop datafile
+
+  datafile backup
+
+ datafile restore
 
 ## view
  
