@@ -42,6 +42,19 @@
  
 <img width="792" height="780" alt="image" src="https://github.com/user-attachments/assets/28184723-fee9-42dd-b538-a10278c3e609" />
 
+ # control file
+
+ select name from v$controlfile;(don't show in nomount mode)
+
+ 
+<img width="827" height="305" alt="image" src="https://github.com/user-attachments/assets/ca6fb846-0884-407b-b677-237161bbb966" />
+
+ 
+
+
+
+ 
+
 
 
  
