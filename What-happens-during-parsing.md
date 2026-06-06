@@ -22,3 +22,27 @@
 
  
 <img width="502" height="191" alt="image" src="https://github.com/user-attachments/assets/24178af2-0901-47e8-a5f7-aa26f6a594c8" />
+
+ # Syntax check
+  
+<img width="816" height="377" alt="image" src="https://github.com/user-attachments/assets/acd11821-5f84-49e3-a02a-144ee0244fb2" />
+
+ # show datafiles
+
+  desc dba_data_files;
+ 
+ <img width="915" height="491" alt="image" src="https://github.com/user-attachments/assets/6eba7930-ae56-494a-8d84-24855b9a13dd" />
+
+ # show tablespaces
+ 
+ desc dba_tablespaces;
+ 
+<img width="882" height="487" alt="image" src="https://github.com/user-attachments/assets/b4697093-d752-42bc-8576-5dd1919a9f99" />
+
+ 
+<img width="792" height="780" alt="image" src="https://github.com/user-attachments/assets/28184723-fee9-42dd-b538-a10278c3e609" />
+
+
+
+ 
+ 
