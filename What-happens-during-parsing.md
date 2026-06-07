@@ -49,6 +49,32 @@
  
 <img width="827" height="305" alt="image" src="https://github.com/user-attachments/assets/ca6fb846-0884-407b-b677-237161bbb966" />
 
+ # desc v$parameter
+
+ ## select num,name,value,issys modifiable from v$parameter;
+
+  FALSE-NO CHANGE(dynamically)
+
+  IMMEDIATE- Change data  during database running time, without database down
+
+ DEFERRED-must database down
+
+ # redu log file
+ 
+ select * from v$logfile;
+
+ 
+<img width="965" height="317" alt="image" src="https://github.com/user-attachments/assets/63e49212-c239-47a2-9557-6ecc43e30647" />
+
+
+
+  
+  
+  
+
+<img width="1001" height="426" alt="image" src="https://github.com/user-attachments/assets/2445aea6-cbe2-4293-a85f-732660688a6b" />
+
+
  
 
 
