@@ -59,20 +59,29 @@
 
  DEFERRED-must database down
 
+ <img width="1001" height="426" alt="image" src="https://github.com/user-attachments/assets/2445aea6-cbe2-4293-a85f-732660688a6b" />
+
  # redu log file
  
- select * from v$logfile;
+ ## select * from v$logfile;
 
  
 <img width="965" height="317" alt="image" src="https://github.com/user-attachments/assets/63e49212-c239-47a2-9557-6ecc43e30647" />
 
+  ## select * from v$log;
+
+<img width="1657" height="215" alt="image" src="https://github.com/user-attachments/assets/d4473055-6b8e-4fa4-a3d3-8051ce4f4138" />
+
+
+ 
+
 
 
   
   
   
 
-<img width="1001" height="426" alt="image" src="https://github.com/user-attachments/assets/2445aea6-cbe2-4293-a85f-732660688a6b" />
+
 
 
  
