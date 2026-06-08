@@ -38,6 +38,11 @@
 
 ## 7.how to check system privilege assigned to a user?
 
+  desc dba_sys_privs;
+
+<img width="780" height="346" alt="image" src="https://github.com/user-attachments/assets/82a6f423-8fcf-4ea2-8dbf-03fa9431bb0b" />
+
+
  grant create session to username;
   
 <img width="651" height="340" alt="image" src="https://github.com/user-attachments/assets/923d8de6-2aa2-443e-89b8-4c24075bfe3b" />
