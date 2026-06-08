@@ -72,6 +72,67 @@
 ## 10. Create a script to kill session of a specific user ?
 
 
+#  privilege
+
+## 1.grant system prives (create session,create tablespace) to user SHAUSR ?
+
+ grante create session,create tablespaces to SHAUSR;
+
+
+<img width="815" height="212" alt="image" src="https://github.com/user-attachments/assets/88657cd9-b698-4fce-8444-3baba89e6947" />
+
+## 2.grant system prives (create session,create tablespace) to user SHAUSR1 with admin option> 
+
+ grant create session,create tablespace to SHAUSR1 with admin option;
+ 
+<img width="741" height="172" alt="image" src="https://github.com/user-attachments/assets/8233da00-a56b-443e-aa4c-743ca05dd2ec" />
+
+## how to check which user has admin privs ?
+
+ select grantee,privilege ,admin_option from dba_sys_privs where grantee='SHAUSR1';
+
+<img width="932" height="147" alt="image" src="https://github.com/user-attachments/assets/31b7fc04-b5a2-4bb6-b517-978e4504e9ce" />
+
+##  11.grant object privs (select,insert) to user SHAUSR to access and insert hr.employee tables
+
+ grant select,insert on hr.employee to SHAUSR;
+
+<img width="667" height="597" alt="image" src="https://github.com/user-attachments/assets/98f6078f-b059-4965-a5e4-2a828c5914a8" />
+
+<img width="1031" height="412" alt="image" src="https://github.com/user-attachments/assets/7850c03a-8e57-436f-9825-795db6ed9713" />
+
+## Grant object privs(select,update) to user SHAUSR1 to access and append hr.employee table with grant option ?
+
+grant select,update on hr.employee to SHAUSR1 with grant option;
+
+ 
+<img width="1182" height="207" alt="image" src="https://github.com/user-attachments/assets/cf6dd552-6505-4c69-8993-716c56b5e156" />
+
+## create a read user "SHA_READ" and grant select privs to access all hr schemas database object with script
+
+
+ create user SHA_READ identified by oracle default tablespace hr quota 1g on hr;
+
+<img width="985" height="451" alt="image" src="https://github.com/user-attachments/assets/668d56e0-8505-47b6-951a-755f43343fe3" />
+
+## revoke system privs (create session,create tablespace) from user SHAUSR
+
+   REVOKE CREATE SESSION, CREATE TABLESPACE FROM SHAUSR;
+
+<img width="767" height="185" alt="image" src="https://github.com/user-attachments/assets/5bbec860-a1a8-44d2-9a69-a7bf13e28ebc" />
+
+## 
+
+
+
+
+
+
+
+
+
+
+
  
 
  
