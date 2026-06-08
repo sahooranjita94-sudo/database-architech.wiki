@@ -4,3 +4,18 @@
 
  
 <img width="661" height="177" alt="image" src="https://github.com/user-attachments/assets/5a9062ac-c4c3-4e69-b2e7-808de519879a" />
+
+<img width="548" height="262" alt="image" src="https://github.com/user-attachments/assets/b3f0ef6b-914b-42c4-907d-e4c10781126b" />
+
+## 2.How to check number of user and their account status at DB level ?
+
+ select username ,account_status from dba_users order by username;
+
+ select count(*) from dba_users;
+
+<img width="712" height="667" alt="image" src="https://github.com/user-attachments/assets/3626e058-898b-4c22-bfd6-23832a7b4871" />
+
+<img width="565" height="262" alt="image" src="https://github.com/user-attachments/assets/b6ec5778-8fcc-4197-a869-250dbc98de47" />
+
+##  3.How to lock user account ?
+  
