@@ -33,6 +33,11 @@
 <img width="580" height="262" alt="image" src="https://github.com/user-attachments/assets/cc1d059b-9b62-4085-84c3-892631c3b7de" />
 
 ## 5.How to identify the default tablespace allocated to particular user ?
+  
+  SELECT username,default_tablespace FROM dba_users WHERE username = 'SHAUSR';
+
+<img width="947" height="120" alt="image" src="https://github.com/user-attachments/assets/b65a0a73-8a93-4a12-9bd1-3d15b0b3ec49" />
+
 
 ##  6.How to drop a user noemally and with cascade option?
 
