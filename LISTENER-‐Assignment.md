@@ -28,6 +28,20 @@
 
 <img width="1140" height="696" alt="image" src="https://github.com/user-attachments/assets/8e1fa382-63b0-4f2d-89cc-c2153e0e1a24" />
 
+## How to check status of listener?
+
+ lsnrctl status 
+
+  
+<img width="797" height="225" alt="image" src="https://github.com/user-attachments/assets/bba66c98-9892-4f16-9b32-1afafff1e4c3" />
+
+## what command you will use to reload listener ?
+
+ lsnrctl reload
+
+
+
+
 
 
 
