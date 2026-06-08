@@ -32,6 +32,40 @@
 
 <img width="580" height="262" alt="image" src="https://github.com/user-attachments/assets/cc1d059b-9b62-4085-84c3-892631c3b7de" />
 
+## 5.How to identify the default tablespace allocated to particular user ?
+
+##  6.How to drop a user noemally and with cascade option?
+
+## 7.how to check system privilege assigned to a user?
+
+ grant create session to username;
+  
+<img width="651" height="340" alt="image" src="https://github.com/user-attachments/assets/923d8de6-2aa2-443e-89b8-4c24075bfe3b" />
+
+ 
+<img width="492" height="112" alt="image" src="https://github.com/user-attachments/assets/93daeb11-1370-41e0-a036-b35703a026bf" />
+
+ 
+ 
+<img width="692" height="462" alt="image" src="https://github.com/user-attachments/assets/d9fa4dda-2eaa-4ff6-8ea2-23751a99ef99" />
+
+
+
+## 8. How to check object privilege assigned to a user ?
+
+  grant create table to username;
+
+ alter user username quato 1g on users;
+
+ 
+<img width="662" height="615" alt="image" src="https://github.com/user-attachments/assets/52324e51-acdc-471f-b516-efc9d35547d7" />
+
+<img width="525" height="142" alt="image" src="https://github.com/user-attachments/assets/30d55512-7ca0-4f77-9769-8cf972c1dcae" />
+
+
+## 9. How to check what roles is assigned to a user ?
+## 10. Create a script to kill session of a specific user ?
+
 
  
 
