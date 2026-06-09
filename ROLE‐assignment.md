@@ -1,4 +1,4 @@
-#  create a role name as SHAR1
+# # #  create a role name as SHAR1
 
   > create role SHAR1
 
@@ -36,4 +36,48 @@
  > SELECT COUNT(*) FROM dba_roles;
 
 <img width="682" height="395" alt="image" src="https://github.com/user-attachments/assets/8da6a99b-9972-44b0-a8e8-204c6634c022" />
+
+
+# PROFILE
+
+## how to check what is the default profile associated with database ?
+
+ > desc dba_profiles;
+
+<img width="1505" height="682" alt="image" src="https://github.com/user-attachments/assets/62065e11-3a54-4818-875f-1722ad5bf838" />
+
+ 
+## how to create profile SHA_PR ?
+
+> create profile SHA_PR limit
+  SESSIONS_PER_USER 3
+    FAILED_LOGIN_ATTEMPTS 5
+    PASSWORD_LIFE_TIME 3;
+
+<img width="830" height="645" alt="image" src="https://github.com/user-attachments/assets/52bf3629-66f3-4358-8f28-b1eb5c369d80" />
+
+## how to create a profile with password limits password grace time 10 ?
+
+ >create profile SHA_PR limit
+   password_grace_time 10;
+'
+<img width="531" height="207" alt="image" src="https://github.com/user-attachments/assets/212361ce-897e-4627-ac9d-9e582b7925d0" />
+
+## create a profile with resource limits : session per user unlimited ?
+
+ > CREATE PROFILE SHA1 LIMIT
+    SESSIONS_PER_USER UNLIMITED;
+
+<img width="892" height="251" alt="image" src="https://github.com/user-attachments/assets/504fc3a6-3594-4a12-af58-7e43cf895d7f" />
+
+<img width="917" height="387" alt="image" src="https://github.com/user-attachments/assets/622e23d4-96b1-4c2d-bf02-fd31522ec537" />
+
+
+
+## how to assign a profile SHA_pr to user SHAUSR ?
+
+> ALTER USER SHAUSR PROFILE SHA_PR;
+
+<img width="987" height="185" alt="image" src="https://github.com/user-attachments/assets/d77dd996-e376-4d19-b161-71a9708a89ad" />
+
 
