@@ -1,4 +1,4 @@
-## create a role name as SHAR1
+#  create a role name as SHAR1
 
  create role SHAR1
 
@@ -7,7 +7,7 @@
 
 ## Grant create session,create tablespace privs to SHAR1
  
- # Grant create session,create table to SHAR1;
+ Grant create session,create table to SHAR1;
 
  
 <img width="552" height="147" alt="image" src="https://github.com/user-attachments/assets/b33c0d81-9d77-479f-8493-b89f51b819f4" />
