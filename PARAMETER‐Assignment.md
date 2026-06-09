@@ -18,7 +18,7 @@
 
  { SELECT name, value, issys_modifiable FROM v$parameter
 
-     WHERE issys_modifiable IN ('IMMEDIATE', 'DEFERRED');}
+ WHERE issys_modifiable IN ('IMMEDIATE', 'DEFERRED');}
 
  IMMEDIATE – The parameter can be changed immediately without restarting the database.
 DEFERRED – The parameter can be changed dynamically, but the change takes effect only for new sessions.
