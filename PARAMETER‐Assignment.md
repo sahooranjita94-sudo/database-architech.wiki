@@ -12,7 +12,7 @@
 
   [SELECT name, value, issys_modifiable FROM v$parameter
 
-    WHERE issys_modifiable = 'FALSE';]
+  WHERE issys_modifiable = 'FALSE';]
 
 ## how to check which parameter file which can be change dynamically ?
 
