@@ -1,6 +1,6 @@
 # step by step
 
-1. It stores important database startup and authentication files such as:
+## 1. It stores important database startup and authentication files such as:
 
  spfile<SID>.ora – Server Parameter File
 
@@ -13,17 +13,20 @@
 <img width="765" height="276" alt="image" src="https://github.com/user-attachments/assets/31ce7028-9491-4247-a8d1-bc822c5c36ee" />
 
 
-2. Create manual database
+ ## 2. Create manual database
  
  cat /etc/oratab
 
  vi /etc/oratab
-3. set environment
+
+##  3. set environment
 
  . oraenv
 
   prodm
-4.create pfile
+
+## 4.create pfile
+
 vi initprodm.ora
 
 copy old pfile to paste inside new pfile
@@ -66,7 +69,7 @@ cat initprodm.ora
 
 <img width="1367" height="487" alt="image" src="https://github.com/user-attachments/assets/df0075cc-4bc0-483e-ab11-e456b3378f14" />
 
-5.create adump file,control file,password file
+ ## 5.create adump file,control file,password file
 
 mkdir -p /u01/app/oracle/admin/orcl/adump
 
@@ -78,7 +81,7 @@ cp orapwprod orapwprodm
 
 <img width="1167" height="806" alt="Screenshot 2026-06-23 163401" src="https://github.com/user-attachments/assets/b102321e-b478-4c64-b2b8-bdfe1d83ca34" />
 
-7.sqlplus / as sysdba
+## 7.sqlplus / as sysdba
 
 startup nomount
 
