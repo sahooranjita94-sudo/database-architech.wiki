@@ -117,6 +117,9 @@ CREATE DATABASE prodm
       DATAFILE '/u01/app/oracle/oradata/PRODM/undotbs01.dbf'
       SIZE 200M REUSE AUTOEXTEND ON MAXSIZE UNLIMITED;
 ## cat createdbprodn.sql
+  
+<img width="871" height="362" alt="image" src="https://github.com/user-attachments/assets/7da278f5-7591-4af3-b6c0-64fc12958576" />
+
 
 ### chmod 775 createdbprodn.sql
 
