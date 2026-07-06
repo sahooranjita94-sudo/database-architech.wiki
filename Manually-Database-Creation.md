@@ -89,7 +89,9 @@ startup nomount
 
 ## create database 
 
-## vi createdbprodm.sqlCREATE DATABASE prodm
+## vi createdbprodm.sql 
+
+CREATE DATABASE prodm
 
    USER SYS IDENTIFIED BY sys_password
    USER SYSTEM IDENTIFIED BY system_password
