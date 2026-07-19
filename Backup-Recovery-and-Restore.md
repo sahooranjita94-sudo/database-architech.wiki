@@ -3,7 +3,9 @@ A backup is a copy of the database that can be used to recover data if it is los
 
 ## Types of Oracle Backups
 
-1. Physical backup        2. Logical backup
+1. Physical backup        
+
+2. Logical backup
 
  ## A physical backup is a copy of the actual database files, such as:
 
