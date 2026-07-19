@@ -7,8 +7,9 @@ A backup is a copy of the database that can be used to recover data if it is los
 
 2. Logical backup
 
- ## A physical backup is a copy of the actual database files, such as:
+ ## physical backup 
 
+  A physical backup is a copy of the actual database files, such as:
 
 - Datafiles
  
