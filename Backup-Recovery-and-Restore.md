@@ -45,6 +45,8 @@ A backup is a copy of the database that can be used to recover data if it is los
 
 RMAN (Recovery Manager) is Oracle's built-in utility used to back up, restore, recover, and manage Oracle database backups
 
+-database must up and runnig AND ARCHIVE log enables.
+
 
 RMAN backup store data in fast_recovery_area 
 
@@ -66,7 +68,26 @@ RMAN backup store data in fast_recovery_area
 
 ->select name,open_mode,log_mode from v$database; (use to check database)
 
+<img width="707" height="520" alt="image" src="https://github.com/user-attachments/assets/a52ff86d-98ce-47ef-92cc-51784cfc0e5c" />
+
+
+-archive log list;
+
+<img width="630" height="651" alt="image" src="https://github.com/user-attachments/assets/a445ec6f-a3ee-4074-ad0a-822a499386fe" />
+
+
+
 ->!rman target /
+
+<img width="1067" height="535" alt="image" src="https://github.com/user-attachments/assets/c6d9957c-6646-4ebe-a9b6-58b2e95a18c2" />
+
+
+-rman>list backup;
+
+-rman>delete backup;
+
+<img width="1340" height="490" alt="image" src="https://github.com/user-attachments/assets/93565d8e-e583-4eac-9295-6775d249268c" />
+
 
 - rman> backup spfile;
 
@@ -77,6 +98,13 @@ RMAN backup store data in fast_recovery_area
 -rman> backup datafile"datafile location'; (/u01/app/oracle/oradata/PROD/user01.dbf)
 
 -rman> backup database plus archivelog; (both database and archive file)
+
+<img width="920" height="677" alt="image" src="https://github.com/user-attachments/assets/c2cb0b13-3556-4bc6-acdb-3083f764cac8" />
+
+
+<img width="971" height="385" alt="image" src="https://github.com/user-attachments/assets/7d143bed-e5c0-497e-9c43-3b79591bcb4e" />
+
+
 
 -rman> backup archive sequence 10;
 
