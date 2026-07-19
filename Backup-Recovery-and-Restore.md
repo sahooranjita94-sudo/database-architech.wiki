@@ -52,6 +52,9 @@ RMAN backup store data in fast_recovery_area
 <img width="485" height="364" alt="image" src="https://github.com/user-attachments/assets/9dbde966-3442-4736-af6c-8917b1af648e" />
 
 
+### if dont have FRA then data store in oracle_home/dbs
+
+
 . Takes full and incremental backups
 
 . Supports online (hot) backups
