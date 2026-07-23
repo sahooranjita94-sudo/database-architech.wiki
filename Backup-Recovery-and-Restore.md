@@ -112,6 +112,38 @@ RMAN backup store data in fast_recovery_area
 
 
 
+## RMAN Level  0 incremental backup
+
+A Level 0 backup copies all used data blocks in the database. It serves as the foundation for future Level 1 incremental backups.
+
+
+backup incremental level 0 database;
+
+<img width="1426" height="572" alt="image" src="https://github.com/user-attachments/assets/971bb68e-1c59-439e-a57d-e5b9e5fe112e" />
+
+
+## level 1
+
+>backup incremental level 1 database;
+
+<img width="1365" height="596" alt="image" src="https://github.com/user-attachments/assets/8266891c-9ea8-4f66-9ef1-6fca25bf4b4b" />
+
+
+## Cumulative
+
+Cumulative Incremental Backup is a type of RMAN Level 1 incremental backup.
+
+A cumulative backup copies all data blocks that have changed since the last Level 0 backup.
+
+>BACKUP INCREMENTAL LEVEL 1 CUMULATIVE DATABASE;
+
+<img width="1456" height="607" alt="image" src="https://github.com/user-attachments/assets/eca6263a-ff4d-49c7-b7eb-616142024da1" />
+
+
+
+
+
+
 
 
 
