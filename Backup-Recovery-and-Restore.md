@@ -128,3 +128,33 @@ RMAN backup store data in fast_recovery_area
 A logical backup exports database objects instead of copying physical files.
 
 Tool used: Data Pump (expdp/impdp).
+
+
+
+# Restore
+
+Restore is the process of retrieving database files from a backup and copying them back to disk.
+
+Restore is the process of copying backup files (datafiles, control files, or archived logs) from the backup location back to their original or a new location
+
+Restore = Copy backup files back to disk.
+
+## RMAN Restore Command:
+
+RMAN> RESTORE DATABASE;
+
+To check backup;
+
+list backup;
+
+<img width="1477" height="617" alt="image" src="https://github.com/user-attachments/assets/1cd4f749-278d-4244-8138-9d6516ddb7ef" />
+
+
+delete backup;
+
+<img width="1616" height="432" alt="image" src="https://github.com/user-attachments/assets/075a29e4-72d3-4862-97c5-91ad93d1983d" />
+
+Read backupset and autobackup 
+<img width="1102" height="757" alt="image" src="https://github.com/user-attachments/assets/0c2c3d67-682b-4f56-8f24-4a184e16ebb0" />
+
+
