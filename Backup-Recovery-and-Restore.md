@@ -187,6 +187,7 @@ delete backup;
 <img width="1616" height="432" alt="image" src="https://github.com/user-attachments/assets/075a29e4-72d3-4862-97c5-91ad93d1983d" />
 
 Read backupset and autobackup 
+
 <img width="1102" height="757" alt="image" src="https://github.com/user-attachments/assets/0c2c3d67-682b-4f56-8f24-4a184e16ebb0" />
 
 
