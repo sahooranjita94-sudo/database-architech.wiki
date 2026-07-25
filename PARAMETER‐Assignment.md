@@ -1,8 +1,40 @@
 ## create profile from spfile to location '/home/oracle/init<sid.ora> 
+
+>CREATE SPFILE FROM PFILE='/home/oracle/initprod.ora';
+
+<img width="745" height="110" alt="image" src="https://github.com/user-attachments/assets/0a5ac29b-18a6-4fc8-8f6a-0a479a00ef70" />
+
+<img width="1117" height="606" alt="image" src="https://github.com/user-attachments/assets/f6f0cbdd-e104-4591-9f3d-b8d9fc44f643" />
+
+
 ## create password file with sys password as oracle1
 ## create parameter file in different loction /u01 and start the db to up and running condition
+
+> CREATE PFILE='/u01/initprod.ora' FROM SPFILE;
+
+<img width="622" height="171" alt="image" src="https://github.com/user-attachments/assets/ab792b5a-8e96-4427-81e7-0c778f94d065" />
+
 ## how to check all parameter associated with database
-## how to change spacificparameters with scope=both/spfile/memory
+
+ > show parameter;
+
+>show parameter db_name;
+
+<img width="1067" height="712" alt="image" src="https://github.com/user-attachments/assets/9fdbfbaf-ed3b-4c5a-8384-f73e6b987aa5" />
+
+## how to change spacific parameters with scope=both/spfile/memory
+
+<img width="801" height="445" alt="image" src="https://github.com/user-attachments/assets/af4ac933-1d78-4627-a2de-021fa89d39f9" />
+
+
+<img width="572" height="126" alt="image" src="https://github.com/user-attachments/assets/e8d026bc-44b7-4458-a4ab-075eb069ff35" />
+
+
+>ALTER SYSTEM SET parameter_name = value SCOPE = BOTH;
+
+>ALTER SYSTEM SET parameter_name = value SCOPE = SPFILE;
+
+>ALTER SYSTEM SET parameter_name = value SCOPE = MEMORY;
 
 
 
