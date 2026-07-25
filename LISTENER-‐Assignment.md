@@ -39,6 +39,25 @@
 
  lsnrctl reload
 
+## how to check listener status from os prompt ?
+
+
+lsnrctl status
+
+<img width="797" height="225" alt="image" src="https://github.com/user-attachments/assets/bba66c98-9892-4f16-9b32-1afafff1e4c3" />
+
+## how to kill listener process from os prompt?
+
+ps -ef | grep tnslsnr
+kill <PID>
+
+## how to check listener log?
+
+Listener Log File
+/u01/app/oracle/diag/tnslsnr/hostname/listener/trace/listener.log
+
+
+
 
 
 
