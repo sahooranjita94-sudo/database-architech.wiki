@@ -1,17 +1,26 @@
 # Restore users datafile
 
 >login to database 
+
 >go to rman tool
+
 >backup database plus archivelog
+
 >remove all datafile
+
 >forcefully shutdown database
+
 
 <img width="945" height="457" alt="image" src="https://github.com/user-attachments/assets/c14feead-2a16-42d4-b5b6-84271967cb81" />
 
 >startup using rman tool
+
 >restore database
+
 >recover database
+
 >alter database mount;
+
 >alter database open;
 
 
