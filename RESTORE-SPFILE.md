@@ -36,7 +36,9 @@ then remove spfile from the location
 
 >then start up using RMAN tool
 
-*****restore spfile from'/u01/app/oracle/fast_recovery_area/PROD/autobackup/2026_07_29/o1_mf_s_1239879877_o6m47ftw_.bkp';
+(restore spfile from 'backuplocation')
+
+* restore spfile from'/u01/app/oracle/fast_recovery_area/PROD/autobackup/2026_07_29/o1_mf_s_1239879877_o6m47ftw_.bkp';
 
 > after shutdown rman
 
