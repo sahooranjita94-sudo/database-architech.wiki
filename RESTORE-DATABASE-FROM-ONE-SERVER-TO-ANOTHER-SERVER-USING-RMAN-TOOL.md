@@ -1,5 +1,24 @@
 # RESTORE DATABASE STEP BY STEP
 
+
+Install Oracle Database software on the target server.
+
+Create an RMAN backup of the source database, including the control file and archived redo logs.
+
+Transfer the backup files to the target server using a secure file transfer method.
+
+Start the target database instance in the NOMOUNT state.
+
+Restore the control file using RMAN.
+
+Mount the database.
+
+Restore the database datafiles from the transferred backup.
+
+Recover the database by applying the archived redo logs.
+
+Open the database using resetlog.
+
 <img width="1332" height="795" alt="image" src="https://github.com/user-attachments/assets/cc098d35-a894-4939-a448-04bddb46ec72" />
 
 
