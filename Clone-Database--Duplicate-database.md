@@ -10,3 +10,5 @@ Backup and recovery: Create a duplicate before making major changes.
 Training: Provide a realistic environment for learning or demonstrations.
 
 Migration: Move a database to another server or environment.
+
+<img width="972" height="577" alt="image" src="https://github.com/user-attachments/assets/4684506f-f707-47f3-bb39-414d7f018c40" />
