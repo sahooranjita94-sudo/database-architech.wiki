@@ -1,4 +1,5 @@
-# CRONTAB
+# CRONTAB using RMAN Tool
+
 Crontab is a Linux utility used to schedule commands or scripts to run automatically at specified times.
 
 Oracle DBAs commonly use it for database backups, monitoring scripts, archive-log checks, cleanup jobs, and health checks
