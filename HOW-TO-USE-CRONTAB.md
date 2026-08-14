@@ -49,4 +49,13 @@ EOF
 
 
 
-} 
+
+
+## crontab backup in expdp
+
+<img width="747" height="692" alt="image" src="https://github.com/user-attachments/assets/88451012-8f13-49b4-a3ac-fd493111e845" />
+
+<img width="828" height="407" alt="image" src="https://github.com/user-attachments/assets/fc6e3e0f-2428-4294-9cc5-21a9bf3801aa" />
+
+<img width="726" height="253" alt="image" src="https://github.com/user-attachments/assets/62ba2ba0-2d37-4b91-acea-8ba30d50077c" />
+
