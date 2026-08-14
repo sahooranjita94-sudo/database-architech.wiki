@@ -11,21 +11,31 @@ Oracle DBAs commonly use it for database backups, monitoring scripts, archive-lo
 
 
 export ORACLE_SID=ORCL
+
 export ORACLE_HOME=/u01/app/oracle/product/19.0.0/dbhome_1
+
 export PATH=$ORACLE_HOME/bin
+
 rman target / <EOF
 
 RUN
+
 {
+
 backup database plus archivelog;
+
 }
+
 EOF
 
 :WQ! (SAVE)
 
 > CHMOD 775 rmanbkp.sha
+
 >./rmanbkp.sha (to check backup)
+
 >crontab -e (open new tab)
+
 >* * * * *  (19 7 * * *)/u02/rmanbkp.sha >/u02/output.log  (wq save)
 
 >crontab -l (to check output)
