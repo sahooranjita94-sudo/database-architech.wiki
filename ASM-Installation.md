@@ -47,6 +47,12 @@ grid install
 <img width="802" height="616" alt="image" src="https://github.com/user-attachments/assets/9b16cfc7-a432-4abc-af88-35b6e1021511" />
 
 
+run two script
+
+<img width="706" height="212" alt="image" src="https://github.com/user-attachments/assets/555e631e-9484-4767-988a-23281d4001f8" />
+
+
+
 
 
 
