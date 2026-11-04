@@ -140,8 +140,51 @@ oracleasm createdisk FRA/dev/sdb2
 
 <img width="1075" height="612" alt="image" src="https://github.com/user-attachments/assets/f6b890c6-1188-460c-8f66-402637215167" />
 
-unzip
+
+# From Root
+
+**df -h**
+
+<img width="630" height="335" alt="Screenshot 2026-10-29 145256" src="https://github.com/user-attachments/assets/7f5b8f48-7c4d-4012-a5a9-b70c31e87c53" />
+
+
+**Unzip 19c grid software under grid home **
+
+_cd $ORACLE_HOME_
+
+unzip linuxx64_12201_grid_home.zip -d /u01/app/grid/product/19.0.0/grid_home
+
+
+
+
 <img width="1146" height="790" alt="image" src="https://github.com/user-attachments/assets/cb677c5e-3d84-4e52-8069-736150c1fbda" />
+
+
+**Again unzip oracle software under oracle home**
+
+<img width="682" height="470" alt="image" src="https://github.com/user-attachments/assets/a8bc0b76-8379-4714-809b-ce32dc1fc355" />
+
+
+# go to cd $grid_home then run ./gridsetup.sh
+
+
+<img width="705" height="467" alt="Screenshot 2026-10-29 151609" src="https://github.com/user-attachments/assets/4c123b76-e05c-4e1a-85e9-bea2708f11c9" />
+
+<img width="807" height="607" alt="Screenshot 2026-10-29 152100" src="https://github.com/user-attachments/assets/ac2fafce-7018-4a8b-9943-52cf93439e7d" />
+
+<img width="803" height="603" alt="Screenshot 2026-10-29 152843" src="https://github.com/user-attachments/assets/501ac1b9-2ca7-4fce-b4c3-5db181eede80" />
+
+## run this script in root
+
+<img width="706" height="212" alt="Screenshot 2026-10-29 153453" src="https://github.com/user-attachments/assets/975dbcc8-a6ae-442e-be3a-77da03961a39" />
+
+**select another disk FRA**
+
+<img width="975" height="557" alt="Screenshot 2026-10-30 102208" src="https://github.com/user-attachments/assets/e3352d41-e5bb-4786-9c36-6b002ee72d48" />
+
+****
+
+
 
 partion
 <img width="725" height="595" alt="image" src="https://github.com/user-attachments/assets/e8215510-3242-497e-9ec3-0fb199a289e3" />
@@ -175,6 +218,17 @@ run two script
 
 <img width="706" height="212" alt="image" src="https://github.com/user-attachments/assets/555e631e-9484-4767-988a-23281d4001f8" />
 
+
+**login oracle user then **
+
+go to cd $oracle_home/bin
+
+**create database**
+
+then run
+./dbca
+
+<img width="585" height="252" alt="Screenshot 2026-10-30 102604" src="https://github.com/user-attachments/assets/cc003605-69b0-4e2b-a173-33b110ebce69" />
 
 
 
