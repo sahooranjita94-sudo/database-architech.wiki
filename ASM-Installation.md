@@ -47,14 +47,6 @@ yum -y install oracleasm*
 yum -y install kmod-oracleasm*
 
 
-
-
-
-<img width="927" height="267" alt="image" src="https://github.com/user-attachments/assets/858e540b-9a11-4ad2-970a-cac88d9596e5" />
-
-
-<img width="671" height="107" alt="image" src="https://github.com/user-attachments/assets/635112c8-6a85-434b-94ab-b949c8a036b2" />
-
 **Add below OS groups**
 
 ##Root
