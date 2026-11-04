@@ -137,11 +137,7 @@ oracleasm createdisk FRA/dev/sdb2
 
 
 
-<img width="652" height="102" alt="Screenshot 2026-10-29 142113" src="https://github.com/user-attachments/assets/61bc1c89-20fb-4b09-a4b0-de21b247ac53" />
 
-
-
-<img width="692" height="272" alt="image" src="https://github.com/user-attachments/assets/205c3fde-53a8-4f8e-a6fe-0db8e9ac8277" />
 <img width="1075" height="612" alt="image" src="https://github.com/user-attachments/assets/f6b890c6-1188-460c-8f66-402637215167" />
 
 unzip
