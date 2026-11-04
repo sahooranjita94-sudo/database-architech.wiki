@@ -45,18 +45,98 @@ yum -y install kmod-oracleasm*
 
 <img width="927" height="267" alt="image" src="https://github.com/user-attachments/assets/858e540b-9a11-4ad2-970a-cac88d9596e5" />
 
+
 <img width="671" height="107" alt="image" src="https://github.com/user-attachments/assets/635112c8-6a85-434b-94ab-b949c8a036b2" />
+
+**Add below OS groups**
+##Root
+groupadd -g 54327 asmdba
+groupadd -g 54328 asmoper
+groupadd -g 54329 asmadmin
+
+<img width="583" height="125" alt="Screenshot 2026-10-29 140537" src="https://github.com/user-attachments/assets/71d301fd-83c1-4f93-972d-63db6a89ce44" />
+
 
 
 <img width="652" height="102" alt="image" src="https://github.com/user-attachments/assets/ab6ee2b9-94ed-4f6e-9d16-e1a08d8b1e6a" />
+
+**Addasmdba as secondary group to Oracle user**
+
+usermod -a -G asmdba oracle
+
+Create Grid User
+
+useradd -u 54331 -g oinstall -G dba,asmdba,asmoper,asmadmin,racdba grid
+
+**Change the password for Oracle and Grid user**
+
+passwd oracle
+passwd grid
+
+<img width="928" height="268" alt="Screenshot 2026-10-29 140907" src="https://github.com/user-attachments/assets/c6bdf0bf-77c4-4e6b-8866-be1431c2d9c7" />
+
+
+**Create the Directories for Oracle Database installation**
+
+mkdir -p /u01/app/oracle
+
+mkdir -p /u01/app/oracle/product/19.0.0/dbhome_1
+
+chwon -R oracle:oinstall /u01
+
+<img width="671" height="107" alt="Screenshot 2026-10-29 141344" src="https://github.com/user-attachments/assets/bc3db56b-ded6-48c1-8bdd-ca1b0700c30b" />
+
+
+**Create the Directories for Oracle Grid installation**
+
+mkdir –p  /u01/app/grid
+
+mkdir –p  /u01/app/grid/product/19.0.0/grid_home
+
+chown -R grid:oinstall  /u01/app/grid
+
+chmod-R 775 /u01
+
+ **Configure Oracle ASM**
+
+oracleasm configure -i
+
+<img width="692" height="272" alt="Screenshot 2026-10-29 142408" src="https://github.com/user-attachments/assets/b91acb49-02ac-4723-ae3d-587cf14341f0" />
+
+**init 0**
+
+**Newly added disk**
+
+
+<img width="1080" height="805" alt="Screenshot 2026-10-29 143157" src="https://github.com/user-attachments/assets/dba0dc07-37e6-43c4-85ca-9ccb87f4354d" />
+<img width="1075" height="612" alt="Screenshot 2026-10-29 143559" src="https://github.com/user-attachments/assets/46ab654b-c7e6-4ee8-a8ad-97d6c1db277b" />
+
+**Create separate ASM Disk for each partition**
+
+fdisk -l
+
+fdisks -l /dev/sdb
+
+oracleasm createdisk DATA /dev/sdb1
+oracleasm createdisk FRA/dev/sdb2
+
+
+<img width="1080" height="822" alt="image" src="https://github.com/user-attachments/assets/a95df873-f6b5-482b-a96c-8e2c6c90998d" />
+
+
+<img width="905" height="662" alt="image" src="https://github.com/user-attachments/assets/5837e6fe-b412-42e0-8203-0342de174610" />
+
+
+
+
+
+
+<img width="652" height="102" alt="Screenshot 2026-10-29 142113" src="https://github.com/user-attachments/assets/61bc1c89-20fb-4b09-a4b0-de21b247ac53" />
 
 
 
 <img width="692" height="272" alt="image" src="https://github.com/user-attachments/assets/205c3fde-53a8-4f8e-a6fe-0db8e9ac8277" />
 <img width="1075" height="612" alt="image" src="https://github.com/user-attachments/assets/f6b890c6-1188-460c-8f66-402637215167" />
-disk create
-<img width="1080" height="822" alt="image" src="https://github.com/user-attachments/assets/a95df873-f6b5-482b-a96c-8e2c6c90998d" />
-<img width="905" height="662" alt="image" src="https://github.com/user-attachments/assets/5837e6fe-b412-42e0-8203-0342de174610" />
 
 unzip
 <img width="1146" height="790" alt="image" src="https://github.com/user-attachments/assets/cb677c5e-3d84-4e52-8069-736150c1fbda" />
