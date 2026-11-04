@@ -2,6 +2,12 @@
 
 In Oracle DBA SHUTDOWN is used to stop the Oracle database. There are 4 types of shutdown mode
 
+
+<img width="1090" height="480" alt="image" src="https://github.com/user-attachments/assets/5b606d3f-3451-48e4-983c-03b65332e31e" />
+
+
+
+
 1. **SHUTDOWN NORMAL**
 
 > Waits for all users to disconnect.
@@ -103,6 +109,3 @@ In Oracle DBA SHUTDOWN is used to stop the Oracle database. There are 4 types of
 
 
 
-## 1. **SHUTDOWN NORMAL**
-
-  SQL > SHUTDOWN NORMAL;
