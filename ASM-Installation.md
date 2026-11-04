@@ -1,4 +1,46 @@
-# step by step
+# ASM (ASM stands for Automatic Storage Management)
+
+ASM is an Oracle feature used to manage database storage automatically.
+
+ASM manages how Oracle database files are stored, organized and protected on disks
+
+>step by step
+
+# Oracle ASM installation steps
+
+1. Install Oracle VirtualBox
+
+Create a Linux virtual machine (Oracle Linux).
+
+<img width="773" height="707" alt="Screenshot 2026-10-29 105506" src="https://github.com/user-attachments/assets/02dec886-f87c-4323-bcb3-f6779f277846" />
+
+<img width="741" height="652" alt="Screenshot 2026-10-29 105535" src="https://github.com/user-attachments/assets/dc396ac7-182b-4cf2-b225-ecd9d2a60dbf" />
+
+<img width="795" height="657" alt="Screenshot 2026-10-29 113330" src="https://github.com/user-attachments/assets/9cb9bb33-8708-4eba-ad60-6e54b72b5373" />
+
+<img width="518" height="461" alt="Screenshot 2026-10-29 124646" src="https://github.com/user-attachments/assets/3e23ed5b-d17d-44e7-a4fd-c083cb4053ce" />
+
+
+# 1  **Prerequisites for ASM** 
+2   Configure Oracle ASM
+3    Install Grid Software	
+4    Configure ASM Diskgroups
+5    Install Oracle Software
+6   DBCA Create Database on ASM
+
+##Root
+
+> ping google.com
+
+
+<img width="778" height="398" alt="Screenshot 2026-10-29 135416" src="https://github.com/user-attachments/assets/f3a12d05-8d68-4ef6-98c9-b66cb2e188a5" />
+
+yum install -y oracle-database-preinstall-19c
+yum -y install oracleasm*
+yum -y install kmod-oracleasm*
+
+
+
 
 
 <img width="927" height="267" alt="image" src="https://github.com/user-attachments/assets/858e540b-9a11-4ad2-970a-cac88d9596e5" />
