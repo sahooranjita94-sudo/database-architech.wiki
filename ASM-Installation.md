@@ -22,10 +22,15 @@ Create a Linux virtual machine (Oracle Linux).
 
 
 # 1  **Prerequisites for ASM** 
+
 2   Configure Oracle ASM
-3    Install Grid Software	
+
+3    Install Grid Software
+	
 4    Configure ASM Diskgroups
+
 5    Install Oracle Software
+
 6   DBCA Create Database on ASM
 
 ##Root
@@ -36,7 +41,9 @@ Create a Linux virtual machine (Oracle Linux).
 <img width="778" height="398" alt="Screenshot 2026-10-29 135416" src="https://github.com/user-attachments/assets/f3a12d05-8d68-4ef6-98c9-b66cb2e188a5" />
 
 yum install -y oracle-database-preinstall-19c
+
 yum -y install oracleasm*
+
 yum -y install kmod-oracleasm*
 
 
@@ -49,9 +56,12 @@ yum -y install kmod-oracleasm*
 <img width="671" height="107" alt="image" src="https://github.com/user-attachments/assets/635112c8-6a85-434b-94ab-b949c8a036b2" />
 
 **Add below OS groups**
+
 ##Root
 groupadd -g 54327 asmdba
+
 groupadd -g 54328 asmoper
+
 groupadd -g 54329 asmadmin
 
 <img width="583" height="125" alt="Screenshot 2026-10-29 140537" src="https://github.com/user-attachments/assets/71d301fd-83c1-4f93-972d-63db6a89ce44" />
@@ -71,6 +81,8 @@ useradd -u 54331 -g oinstall -G dba,asmdba,asmoper,asmadmin,racdba grid
 **Change the password for Oracle and Grid user**
 
 passwd oracle
+
+
 passwd grid
 
 <img width="928" height="268" alt="Screenshot 2026-10-29 140907" src="https://github.com/user-attachments/assets/c6bdf0bf-77c4-4e6b-8866-be1431c2d9c7" />
@@ -118,6 +130,8 @@ fdisk -l
 fdisks -l /dev/sdb
 
 oracleasm createdisk DATA /dev/sdb1
+
+
 oracleasm createdisk FRA/dev/sdb2
 
 
