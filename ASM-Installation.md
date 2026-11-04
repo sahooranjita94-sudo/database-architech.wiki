@@ -131,10 +131,6 @@ oracleasm createdisk DATA /dev/sdb1
 oracleasm createdisk FRA/dev/sdb2
 
 
-<img width="1080" height="822" alt="image" src="https://github.com/user-attachments/assets/a95df873-f6b5-482b-a96c-8e2c6c90998d" />
-
-
-<img width="905" height="662" alt="image" src="https://github.com/user-attachments/assets/5837e6fe-b412-42e0-8203-0342de174610" />
 
 
 
