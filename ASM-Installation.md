@@ -76,10 +76,10 @@ useradd -u 54331 -g oinstall -G dba,asmdba,asmoper,asmadmin,racdba grid
 <img width="928" height="268" alt="Screenshot 2026-10-29 140907" src="https://github.com/user-attachments/assets/cb76e075-8373-444d-bbb6-fc4b70a1811c" />
 
 
-passwd oracle
+ **Change passwd oracle**
 
 
-passwd grid
+** Change passwd grid**
 
 <img width="928" height="268" alt="Screenshot 2026-10-29 140907" src="https://github.com/user-attachments/assets/c6bdf0bf-77c4-4e6b-8866-be1431c2d9c7" />
 
