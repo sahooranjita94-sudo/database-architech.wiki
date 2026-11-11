@@ -1,5 +1,9 @@
 **Prerequisite  for 12C**
 
+**Step by step**
+
+# yum install oracle-database-server-12cR2-preinstall -y
+
 <img width="1406" height="847" alt="image" src="https://github.com/user-attachments/assets/0936fb78-95ac-4177-a3a9-464a4c5dfd86" />
 
 **Change passwd**
@@ -8,7 +12,7 @@ passwd oracle
 
 <img width="1425" height="402" alt="image" src="https://github.com/user-attachments/assets/4f39f82b-dc31-419e-b0e3-88988cd6be17" />
 
-**unzip 12c**
+**unzip 12c **
 
 <img width="1401" height="580" alt="image" src="https://github.com/user-attachments/assets/184f7ba3-7297-4f7a-8f16-e7b1545afb6f" />
 
