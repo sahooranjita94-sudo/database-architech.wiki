@@ -1,4 +1,4 @@
-# Patching  means applying updates to Oracle software to fix bugs, improve security, and improve database performance and stability
+**Patching  means applying updates to Oracle software to fix bugs, improve security, and improve database performance and stability**
 
 **Why do we do patching**
 
