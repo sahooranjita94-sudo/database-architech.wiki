@@ -58,6 +58,11 @@ It captures information about active sessions approximately every second
 1. How to generate an ASH report
 
 
+<img width="895" height="705" alt="image" src="https://github.com/user-attachments/assets/02e6c3af-cf42-41fd-9d94-cc67508df1ab" />
+
+
+
+
 
 
 
