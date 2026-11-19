@@ -109,7 +109,22 @@ ALTER SYSTEM SET PROCESSES = 300 SCOPE = SPFILE;
 
 ## How to set recovery file destination to '/u01/app/oracle/FRA'
 
+1-mkdir -p /u01/app/oracle/FRA
+
+ALTER SYSTEM SET DB_RECOVERY_FILE_DEST='/u01/app/oracle/FRA' SCOPE=BOTH;
+
+
+ALTER SYSTEM SET DB_RECOVERY_FILE_DEST_SIZE=10G SCOPE=BOTH;
+
+
+SHOW PARAMETER db_recovery_file_dest;
+
+
+
 <img width="592" height="346" alt="image" src="https://github.com/user-attachments/assets/80a54e42-2797-4feb-a765-4df326d2ae30" />
+
+
+<img width="655" height="202" alt="image" src="https://github.com/user-attachments/assets/25fe2114-9b94-4d66-83fd-56c0efc8d86c" />
 
 
       
