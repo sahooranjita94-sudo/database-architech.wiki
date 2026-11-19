@@ -95,3 +95,26 @@ SELECT SID, SERIAL#, USERNAME, STATUS, LAST_CALL_ET, MACHINE, PROGRAM FROM V$SES
 ## How to kill multiple inactive session via script?
 
 
+## Commands to check blocking session
+
+SELECT SID,SERIAL#,USERNAME,BLOCKING_SESSION,STATUS, EVENT, WAIT_CLASS FROM V$SESSION WHERE BLOCKING_SESSION IS NOT NULL;
+
+<img width="677" height="360" alt="image" src="https://github.com/user-attachments/assets/830978de-638b-46c1-90d1-439329d724aa" />
+
+## How to increase process parameters?
+
+ALTER SYSTEM SET PROCESSES = 300 SCOPE = SPFILE;
+
+# ARCHIVELOG:
+
+## How to set recovery file destination to '/u01/app/oracle/FRA'
+
+<img width="592" height="346" alt="image" src="https://github.com/user-attachments/assets/80a54e42-2797-4feb-a765-4df326d2ae30" />
+
+
+      
+      
+
+
+
+
