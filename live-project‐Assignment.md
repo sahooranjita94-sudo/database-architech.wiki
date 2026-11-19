@@ -174,6 +174,12 @@ SHOW PARAMETER db_recovery_file_dest;
 
 <img width="1527" height="82" alt="image" src="https://github.com/user-attachments/assets/ecb12519-9894-41be-8be2-6aa96ba714cb" />
 
+## How to check FRA Usage
+
+# DB CREATE/DROP & MULTIPLEXING:
+
+## Manual Database Creation
+
 
 
 
