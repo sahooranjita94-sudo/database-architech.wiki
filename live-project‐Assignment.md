@@ -105,6 +105,8 @@ SELECT SID,SERIAL#,USERNAME,BLOCKING_SESSION,STATUS, EVENT, WAIT_CLASS FROM V$SE
 
 ALTER SYSTEM SET PROCESSES = 300 SCOPE = SPFILE;
 
+<img width="592" height="346" alt="image" src="https://github.com/user-attachments/assets/80a54e42-2797-4feb-a765-4df326d2ae30" />
+
 # ARCHIVELOG:
 
 ## How to set recovery file destination to '/u01/app/oracle/FRA'
@@ -121,10 +123,64 @@ SHOW PARAMETER db_recovery_file_dest;
 
 
 
-<img width="592" height="346" alt="image" src="https://github.com/user-attachments/assets/80a54e42-2797-4feb-a765-4df326d2ae30" />
+
 
 
 <img width="655" height="202" alt="image" src="https://github.com/user-attachments/assets/25fe2114-9b94-4d66-83fd-56c0efc8d86c" />
+
+## How to set recovery file destination Size to 8900MB.
+
+**ALTER SYSTEM SET DB_RECOVERY_FILE_DEST_SIZE = 8900M SCOPE=BOTH;**
+
+
+<img width="632" height="252" alt="image" src="https://github.com/user-attachments/assets/5077ddce-24c9-4d6b-a3a5-797b73d66b25" />
+
+
+## How to enable archivelog?
+
+1-STARTUP MOUNT;
+
+2-ALTER DATABASE ARCHIVELOG;
+
+3-ALTER DATABASE OPEN;
+
+4-SELECT LOG_MODE FROM V$DATABASE;
+
+<img width="492" height="130" alt="image" src="https://github.com/user-attachments/assets/579b93f3-91f5-4bda-9436-d67866d438ea" />
+
+## How to disable archivelog?
+    
+
+ 1- STARTUP MOUNT;
+
+2-ALTER DATABASE NOARCHIVELOG;
+
+3-ALTER DATABASE OPEN;
+
+4-SELECT LOG_MODE FROM V$DATABASE;
+
+
+<img width="342" height="512" alt="image" src="https://github.com/user-attachments/assets/70fe181b-eacc-4230-b3bf-d4c6148d25d9" />
+
+
+## How to Check size of archive generation per day 
+
+******SELECT******
+    ******TRUNC(COMPLETION_TIME) AS ARCHIVE_DATE,******
+    ******ROUND(SUM(BLOCKS * BLOCK_SIZE) / 1024 / 1024, 2) AS ARCHIVE_MB******
+******FROM V$ARCHIVED_LOG******
+******WHERE COMPLETION_TIME >= TRUNC(SYSDATE)******
+******GROUP BY TRUNC(COMPLETION_TIME);******
+
+<img width="1527" height="82" alt="image" src="https://github.com/user-attachments/assets/ecb12519-9894-41be-8be2-6aa96ba714cb" />
+
+
+
+
+
+
+
+
 
 
       
