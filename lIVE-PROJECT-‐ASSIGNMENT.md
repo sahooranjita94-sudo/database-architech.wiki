@@ -103,6 +103,115 @@ Lsnrctl stop
   -> When Listener is up.
 
 
+## List out some ORA error if user is not able to do connectivity  using service name due to listener issues?
+
+
+
+
+
+ORA-12541 → Listener is down.
+
+
+
+ORA-12514 → Service name is not registered.
+
+
+
+ORA-12520 → Handler is not available.
+
+
+
+ORA-12518 → Connection handoff failed.
+
+
+
+ORA-12170 → Connection timeout.
+
+## How to stop, start the Listener Process
+
+**# lsnrctl stop**
+
+
+<img width="891" height="185" alt="image" src="https://github.com/user-attachments/assets/e6dcd385-d102-464f-8672-00e13fb9ed69" />
+
+## How to check status of listener?
+
+**lsnrctl status**
+
+<img width="957" height="447" alt="image" src="https://github.com/user-attachments/assets/aa582b01-5af2-445c-b42f-572844653956" />
+
+## What command you will use to reload listener?
+
+**lsnrctl reload**
+
+<img width="831" height="162" alt="image" src="https://github.com/user-attachments/assets/08daff5c-8fcc-48b1-a0a4-e9d9d747cb38" />
+
+## How to check listener status from OS prompt?
+
+**ps -ef | grep tns**
+
+
+<img width="1092" height="122" alt="image" src="https://github.com/user-attachments/assets/3ddf79c1-57af-4959-8164-9ea907e6eb13" />
+
+## How to kill listener process(PID) from OS prompt?
+
+
+**ps -ef | grep tnslsnr**
+
+kill -9 9559
+
+
+<img width="1085" height="122" alt="image" src="https://github.com/user-attachments/assets/7f849159-901e-42df-9498-198ce543312f" />
+
+## How to check listener logs?
+
+
+$ORACLE_BASE/diag/tnslsnr/<hostname>/listener/trace/
+
+tail -50 listener.log
+
+<img width="1612" height="551" alt="image" src="https://github.com/user-attachments/assets/beab41db-77de-483a-bd96-25fc8cdf3d47" />
+
+# Tablespace and datafiles 
+
+## Create a tablespace sha_tb01.
+
+
+**CREATE TABLESPACE sha_tb01 DATAFILE '/u01/app/oracle/oradata/PROD/sha_tb01.dbf' SIZE 100M AUTOEXTEND ON;**
+
+
+
+<img width="667" height="216" alt="image" src="https://github.com/user-attachments/assets/55ca9c13-dbe9-4527-9f0c-9289eea08e24" />
+
+## Create a datafile named as shadb01.dbf in '/opt/stage/shadb01.dbf' with size 2GB
+
+mkdir -p /opt/stage
+
+ALTER DATABASE DATAFILE '/opt/stage/shadb01.dbf' RESIZE 3G;
+
+<img width="527" height="60" alt="image" src="https://github.com/user-attachments/assets/ef2ded56-a283-470d-828c-5137a5a806b3" />
+
+
+
+<img width="770" height="62" alt="image" src="https://github.com/user-attachments/assets/b4b3052e-1ab4-424b-ab2d-ca26fd460e89" />
+
+<img width="741" height="442" alt="image" src="https://github.com/user-attachments/assets/7ec34055-2567-4caf-8ff9-4db32543a1f9" />
+
+## How to resize datafile shadb01.dbf to 4GB
+
+**ALTER DATABASE DATAFILE '/opt/stage/shadb01.dbf' RESIZE 4G;**
+
+
+<img width="650" height="240" alt="image" src="https://github.com/user-attachments/assets/281655c0-9cb6-4868-829c-2cfa2eadd678" />
+
+
+
+
+
+
+
+
+
 
 
 
