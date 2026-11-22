@@ -204,6 +204,30 @@ ALTER DATABASE DATAFILE '/opt/stage/shadb01.dbf' RESIZE 3G;
 
 <img width="650" height="240" alt="image" src="https://github.com/user-attachments/assets/281655c0-9cb6-4868-829c-2cfa2eadd678" />
 
+## How to check list of datafiles and tablespaces in database.
+
+
+
+**SELECT tablespace_name, file_name FROM dba_data_files;**
+
+<img width="772" height="457" alt="image" src="https://github.com/user-attachments/assets/9d53acc9-4d69-458b-9635-c423893c4380" />
+
+## Command to check tablespace utilization (%free,%used)
+
+<img width="1856" height="250" alt="image" src="https://github.com/user-attachments/assets/39ed6913-bae7-4c4f-b94f-4fe3d27038e7" />
+
+## How will you check the number of datafile & its size which belongs to spcific tablespace.
+
+## How to Drop non default datafile
+
+
+**ALTER TABLESPACE sha_tb01 DROP DATAFILE '/opt/stage/shadb01.dbf';**
+
+
+
+
+
+
 
 
 
