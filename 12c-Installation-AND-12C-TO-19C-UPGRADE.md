@@ -69,6 +69,44 @@ See all these details in these directory
 
 <img width="588" height="156" alt="Screenshot 2026-11-16 121950" src="https://github.com/user-attachments/assets/5e61a76e-0b16-45f3-a2c1-0728eac49ac6" />
 
+run analysed
+
+<img width="1902" height="415" alt="Screenshot 2026-12-02 115043" src="https://github.com/user-attachments/assets/d4c4ec44-01b8-4e52-a1ae-16aecc5df5ac" />
+
+<img width="1347" height="718" alt="Screenshot 2026-12-02 115745" src="https://github.com/user-attachments/assets/8eaf31df-c66f-4e6b-8de7-374f9e826030" />
+
+run deploy
+
+<img width="1757" height="502" alt="Screenshot 2026-12-02 115722" src="https://github.com/user-attachments/assets/914334cf-eb8b-4608-a03c-3329b7963d8a" />
+
+<img width="1307" height="521" alt="image" src="https://github.com/user-attachments/assets/5f3750c3-9187-41f0-b1ee-a8d12dd3b287" />
+
+**move password file and spfile to new ORACLE_HOME/dbs location and listener and tns files to new ORACLE_HOME/network/admin location.**
+
+
+
+
+<img width="1916" height="637" alt="image" src="https://github.com/user-attachments/assets/52d70614-7c28-4f33-b0a2-ff0f69b91eeb" />
+
+
+**Let us set new ORACLE_HOME and new PATH for 19c**
+
+<img width="1142" height="486" alt="image" src="https://github.com/user-attachments/assets/dc0bbb8f-f468-4b40-9615-4f309d126f00" />
+
+
+**Let us do the post upgrade invalid object compilation and gather dictionary stats:**
+
+<img width="1287" height="707" alt="image" src="https://github.com/user-attachments/assets/25124e81-7684-417a-b72a-e03ed3dd039f" />
+
+
+**In our case the current timezone and latest timezone is same so we need not to do anything. If it is found different then the current timezone need to be updated.**
+
+<img width="1112" height="647" alt="image" src="https://github.com/user-attachments/assets/2a9d9ba7-c3d8-4cc7-bbf0-2ff90389e139" />
+
+
+
+
+
 
 
 
