@@ -104,6 +104,15 @@ run deploy
 <img width="1112" height="647" alt="image" src="https://github.com/user-attachments/assets/2a9d9ba7-c3d8-4cc7-bbf0-2ff90389e139" />
 
 
+<img width="1227" height="715" alt="image" src="https://github.com/user-attachments/assets/87033dd6-0088-48ae-ba6a-0c4b07bd5879" />
+
+
+
+
+
+<img width="1066" height="325" alt="image" src="https://github.com/user-attachments/assets/f4cb7518-4302-4024-bccb-44a49775882b" />
+
+<img width="775" height="156" alt="image" src="https://github.com/user-attachments/assets/c83ddd43-549f-457a-bbb8-6a57539f1876" />
 
 
 
